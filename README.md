@@ -12,4 +12,7 @@ npm test
 npm start
 ```
 
-Publication as a GitHub fork and assessment submission are separate pending steps.
+Published with the owner's approval at https://github.com/lrenaad/expressBookReviews.
+GitHub's actual fork parent is `ibm-developer-skills-network/expressBookReviews`.
+The public `final_project/router/general.js` file has been verified against the
+local Git blob. Assessment submission remains a separate step; no grade is claimed.

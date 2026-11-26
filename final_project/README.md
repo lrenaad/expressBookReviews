@@ -69,6 +69,8 @@ The inspected assessment names `ibm-developer-skills-network/expressBookReview`
 relationship with the unavailable singular repository. The actual fork evidence
 must reflect GitHub's real parent metadata.
 
-No remote fork, repository publication, assessment submission, or grade is implied
-by running this application or its tests. Review the implementation and applicable
-course rules before using it for an assessment.
+The repository is now published with the owner's approval at
+https://github.com/lrenaad/expressBookReviews. Its actual parent metadata and the
+public general.js URL were verified. No assessment submission or grade is implied
+by this publication. Review the implementation and applicable course rules before
+using it for an assessment.
