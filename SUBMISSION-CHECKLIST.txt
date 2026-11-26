@@ -1,0 +1,26 @@
+Online Bookstore — Skills Network learner/2583
+The live form contains 11 questions worth 30 points.
+
+Question 1, githubrepo (2 points): PENDING real fork creation and public curl verification.
+Question 2, getallbooks (2 points): actual curl output captured.
+Question 3, getbooksbyISBN (2 points): actual curl output captured.
+Question 4, getbooksbyauthor (2 points): actual curl output captured.
+Question 5, getbooksbytitle (2 points): actual curl output captured.
+Question 6, getbookreview (2 points): actual initial review output captured ({} in official data).
+Question 7, register (3 points): actual registration response captured, HTTP 201.
+Question 8, login (3 points): actual login response captured, HTTP 200, real session cookie used.
+Question 9, reviewadded (2 points): actual addition response with review captured; reviewmodified is extra evidence.
+Question 10, deletereview (2 points): actual deletion response captured, HTTP 200.
+Question 11, general.js (8 points): Axios callback/promise and async/await code implemented and tested; public file URL PENDING publication.
+
+Evidence directory in the certificate workspace: output/bookstore
+Local tests: 8 passed, 0 failed. Tested with Node.js 24.17.0.
+Source seed commit: fa6bb07442d70a4ea72d26c6731d8ff57ed4f9d6
+router/booksdb.js remains unchanged from that official source commit.
+
+The form uses expressBookReview (singular), which returned 404. The actual
+available IBM source is expressBookReviews (plural). Only GitHub's real fork
+metadata can be used for Question 1.
+
+The source and tests are prepared for learner review. No public fork has yet been
+created for this task. No assessment has been submitted and no grade is claimed.
